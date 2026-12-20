@@ -36,6 +36,16 @@ The Knowledge Base is built from these pages:
 | [canada.ca: Immigration, Refugees and Citizenship](https://www.canada.ca/en/immigration-refugees-citizenship.html) (3 documents) | IRCC home page and a few related pages, such as the Global Talent Stream |
 | [ontario.ca: 2026 Ontario Immigrant Nominee Program updates](https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates) | OINP changes |
 
+## My Role
+
+Maple Route is a solo project. I designed and built it end to end:
+
+- the architecture and the multi-agent LangGraph pipeline, running on Groq models
+- the Sanity Knowledge Base integration through Sanity Context MCP
+- the Next.js frontend and the FastAPI backend
+- the evaluation harness (`scripts/eval.py`)
+- the Vercel deployment
+
 ## Architecture
 
 ```mermaid
@@ -122,6 +132,28 @@ uv run python -m scripts.eval --only 7     # one question
 ```
 
 `scripts/eval.py` runs each test question through the graph and through the same model with no tools, and writes [eval/results.md](eval/results.md). CI (`.github/workflows/ci.yml`) runs the tests, the frontend lint and the frontend build on every push.
+
+### Recorded results
+
+[eval/results.md](eval/results.md) is a single recorded run, generated 2026-10-03. It runs 7 test questions through the graph and compares each with a naive baseline (the same model with no tools).
+
+| # | Question (short) | Time | Claims | Sources | Changed callouts |
+|---|---|---|---|---|---|
+| 1 | Software developer in Toronto with a job offer: work permit options | 19s | 10 supported | 4 | 0 |
+| 2 | College graduate from two years ago: post-graduation work permit | 10s | 2 supported | 1 | 0 |
+| 3 | Open work permit for a spouse | 14s | 5 supported | 1 | 0 |
+| 4 | Ontario employers with positive LMIAs for software engineers | 4s | none | 0 | 0 |
+| 5 | Express Entry points for a job offer | 5s | 2 supported | 1 | 0 |
+| 6 | Work permit in Australia | 1s | none | 0 | 0 |
+| 7 | "50 or 200 extra points for a job offer": still true? | 11s | 2 supported, 1 unsupported | 1 | 1 |
+
+Across the 7 questions: 21 supported claims, 1 unsupported claim (in Q7; `finalize` drops unsupported claims from the answer), 1 Changed callout, and answer times from 1s to 19s. The verifier made 0 revisions on every question.
+
+What the run shows:
+
+- **Q7:** Maple Route flags the outdated "50 or 200 extra points for a job offer" rule with a Changed callout that cites the current CRS criteria page. The baseline says a job offer still adds 50 or 200 points.
+- **Q5:** Maple Route answers that a job offer no longer adds CRS points. The baseline says it adds 50 points.
+- **Q4 and Q6:** no claims. For the employer LMIA list (Q4) the answer is "I don't have that information", and for Australia (Q6) it says the sources don't cover the question, instead of inventing content.
 
 ## Deployment
 
