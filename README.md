@@ -36,16 +36,6 @@ The Knowledge Base is built from these pages:
 | [canada.ca: Immigration, Refugees and Citizenship](https://www.canada.ca/en/immigration-refugees-citizenship.html) (3 documents) | IRCC home page and a few related pages, such as the Global Talent Stream |
 | [ontario.ca: 2026 Ontario Immigrant Nominee Program updates](https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates) | OINP changes |
 
-## My Role
-
-Maple Route is a solo project. I designed and built it end to end:
-
-- the architecture and the multi-agent LangGraph pipeline, running on Groq models
-- the Sanity Knowledge Base integration through Sanity Context MCP
-- the Next.js frontend and the FastAPI backend
-- the evaluation harness (`scripts/eval.py`)
-- the Vercel deployment
-
 ## Architecture
 
 ```mermaid
