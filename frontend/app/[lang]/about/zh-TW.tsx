@@ -49,6 +49,60 @@ export function AboutZhTW() {
           （canada.ca）
         </li>
         <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html">
+            2026 年 Express Entry 制度變更
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/high-wage.html">
+            高薪職業及其評估方式
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html">
+            Express Entry：工作邀約（job offer）
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html">
+            Express Entry：類別抽選（category-based selection）
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html">
+            Express Entry：歷次邀請抽選
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html">
+            Express Entry：加拿大經驗類（CEC）
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html">
+            Express Entry：聯邦技術工人計畫（FSW）
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/changes-to-express-entry-for-high-wage-occupations.html">
+            新聞稿：Express Entry 針對高薪職業的變更
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system/amendment-2026-1.html">
+            Express Entry 制度部長指令修訂，2026-1
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
           <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/spouses-dependent-children/eligibility.html">
             配偶和家庭成員的開放式工作簽證：申請資格
           </a>{" "}
@@ -57,6 +111,42 @@ export function AboutZhTW() {
         <li>
           <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html">
             畢業後工作簽證（PGWP）：申請資格
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html">
+            畢業後工作簽證（PGWP）：科系要求
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/employment-social-development/services/foreign-workers.html">
+            以勞動市場影響評估（LMIA）聘僱臨時外籍勞工
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html">
+            學生簽證（study permit）
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html">
+            學生簽證：省或地區證明信（PAL/TAL）
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html">
+            國際經驗加拿大（IEC）：申請資格
+          </a>{" "}
+          （canada.ca）
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/become-candidate.html">
+            國際經驗加拿大（IEC）：建立個人檔案並取得申請邀請
           </a>{" "}
           （canada.ca）
         </li>
