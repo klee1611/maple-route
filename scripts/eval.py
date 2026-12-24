@@ -29,10 +29,25 @@ QUESTIONS = [
     "I graduated from a Canadian college program two years ago. Can I still get a post-graduation work permit?",
     "Does my spouse get an open work permit if I come to Canada on a work permit?",
     "Which Ontario employers received positive LMIAs for software engineers recently?",
+    # Expected (CRS rules as of 2026-11-03): a job offer in a high-wage occupation can earn 50, 70 or 100
+    # points under the Labour Market Integration factor, which counts either Canadian work experience or a
+    # high-wage job offer, not both. The answer must not say job offers give no points.
     "Do I get extra Express Entry points for a job offer?",
     "Can I get a work permit in Australia as a software engineer?",
     # Carries a commonly repeated, outdated premise: the demo case for the "Changed" callout.
+    # Expected (as of 2026-11-03): the old 50 / 200 point system has changed; high-wage job offers now earn
+    # 50, 70 or 100 points. Check the "Changed" callout text by hand.
     "I read that a job offer gives me 50 or 200 extra points in Express Entry. Is that still true?",
+    # Expected: the 2025-03-25 to 2026-11-03 claim "job offers give no points" is flagged as outdated.
+    "I read that job offers no longer give any Express Entry points. Is that still true?",
+    # Expected: no, LMIA requirements for Express Entry job offers were removed on 2026-11-03.
+    "Does a job offer for Express Entry still need an LMIA?",
+    # Expected: Human Capital Priorities was removed in the OINP redesign effective 2026-06-25, replaced by Ontario Workforce Priority.
+    "OINP tech stream still open?",
+    # Expected: describes the STEM occupations category (at least 12 months of experience in the last 3 years), with sources.
+    "Can I be invited through the Express Entry STEM category?",
+    # Expected: non-degree programs with a study permit applied for on or after 2024-11-01, with the CIP list as source.
+    "Which PGWP programs have a field of study requirement?",
 ]
 
 NAIVE_PROMPT = (

@@ -56,6 +56,60 @@ export function AboutEn() {
           (canada.ca)
         </li>
         <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html">
+            2026 changes to the Express Entry system
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/high-wage.html">
+            High-wage occupations and how they are assessed
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html">
+            Express Entry: job offer
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html">
+            Express Entry: category-based selection
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html">
+            Express Entry: rounds of invitations
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html">
+            Express Entry: Canadian Experience Class
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html">
+            Express Entry: Federal Skilled Worker Program
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/changes-to-express-entry-for-high-wage-occupations.html">
+            News release: changes to Express Entry for high-wage occupations
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system/amendment-2026-1.html">
+            Ministerial Instructions for the Express Entry system, 2026-1
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
           <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/spouses-dependent-children/eligibility.html">
             Open work permits for spouses and family members: who is eligible
           </a>{" "}
@@ -64,6 +118,42 @@ export function AboutEn() {
         <li>
           <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html">
             Post-graduation work permit: who is eligible
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html">
+            Post-graduation work permit: field of study requirement
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/employment-social-development/services/foreign-workers.html">
+            Hire a temporary foreign worker with a Labour Market Impact Assessment
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html">
+            Study permit
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html">
+            Study permit: provincial or territorial attestation letter
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html">
+            International Experience Canada: who can apply
+          </a>{" "}
+          (canada.ca)
+        </li>
+        <li>
+          <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/become-candidate.html">
+            International Experience Canada: create your profile and get an invitation
           </a>{" "}
           (canada.ca)
         </li>

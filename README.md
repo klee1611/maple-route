@@ -3,8 +3,12 @@
 A multi-agent AI system that answers questions about a **small set of Canadian immigration topics**, using only official pages stored in a Sanity Knowledge Base:
 
 - Express Entry points (CRS criteria)
+- Express Entry job offer points and high-wage occupations after the November 3, 2026 change
+- Express Entry categories and programs (category-based selection, Canadian Experience Class, Federal Skilled Worker)
 - open work permits for spouses and family members
 - post-graduation work permit eligibility
+- study permits
+- International Experience Canada
 - 2026 changes to the Ontario Immigrant Nominee Program
 - a few related canada.ca pages, such as the Global Talent Stream
 
@@ -30,11 +34,32 @@ The Knowledge Base is built from these pages:
 
 | Source | Topic |
 |---|---|
+| **Express Entry** | |
 | [canada.ca: Express Entry CRS criteria](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html) | Express Entry points |
+| [canada.ca: 2026 changes to the Express Entry system](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/changes.html) | Overview of 2026 Express Entry changes |
+| [canada.ca: High-wage occupations and how we assess them](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/high-wage.html) | High-wage occupations for job offer points |
+| [canada.ca: Express Entry job offer](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/job-offer.html) | Valid job offers for Express Entry |
+| [canada.ca: Express Entry category-based selection](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations/category-based-selection.html) | Express Entry categories, such as STEM |
+| [canada.ca: Express Entry rounds of invitations](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/rounds-invitations.html) | Past Express Entry draws |
+| [canada.ca: Canadian Experience Class](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/canadian-experience-class.html) | Canadian Experience Class eligibility |
+| [canada.ca: Federal Skilled Worker Program](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html) | Federal Skilled Worker eligibility |
+| [canada.ca: News release, changes to Express Entry for high-wage occupations](https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/10/changes-to-express-entry-for-high-wage-occupations.html) | Announcement of the November 3, 2026 change |
+| [canada.ca: Ministerial Instructions 2026-1](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/ministerial-instructions/express-entry-application-management-system/amendment-2026-1.html) | Legal basis for the 2026 Express Entry changes |
+| **Work permits** | |
 | [canada.ca: Open work permits for family members, eligibility](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/spouses-dependent-children/eligibility.html) | Spouse and family work permits |
 | [canada.ca: Post-graduation work permit, eligibility](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html) | Post-graduation work permits |
-| [canada.ca: Immigration, Refugees and Citizenship](https://www.canada.ca/en/immigration-refugees-citizenship.html) (3 documents) | IRCC home page and a few related pages, such as the Global Talent Stream |
+| [canada.ca: Post-graduation work permit, field of study requirement](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility/field-of-study.html) | Fields of study that qualify for a PGWP |
+| [canada.ca: Hire a temporary foreign worker with an LMIA](https://www.canada.ca/en/employment-social-development/services/foreign-workers.html) | Temporary Foreign Worker Program and LMIAs |
+| **Study permits** | |
+| [canada.ca: Study permit](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit.html) | Study permit overview |
+| [canada.ca: Provincial or territorial attestation letter](https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html) | Attestation letters for study permits |
+| **International Experience Canada** | |
+| [canada.ca: International Experience Canada, who can apply](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/eligibility.html) | IEC eligibility by country |
+| [canada.ca: International Experience Canada, create your profile and get an invitation](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/iec/become-candidate.html) | IEC profiles and invitations |
+| **Ontario** | |
 | [ontario.ca: 2026 Ontario Immigrant Nominee Program updates](https://www.ontario.ca/page/2026-ontario-immigrant-nominee-program-updates) | OINP changes |
+| **General** | |
+| [canada.ca: Immigration, Refugees and Citizenship](https://www.canada.ca/en/immigration-refugees-citizenship.html) (3 documents) | IRCC home page and a few related pages, such as the Global Talent Stream |
 
 ## Architecture
 
@@ -156,7 +181,7 @@ The repo is connected to Vercel, and every push to `main` deploys to production.
 - The employer lookup (positive LMIA records) is not built. Employer questions get a "not covered" answer.
 - Answers are only as current as the Knowledge Base's last refresh of each page.
 - Many Knowledge Base citations have a page title but no URL.
-- English only.
+- The interface is available in English, Traditional Chinese and Simplified Chinese.
 
 ## Privacy
 
